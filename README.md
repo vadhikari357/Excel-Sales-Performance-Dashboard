@@ -16,6 +16,11 @@ An interactive Sales Performance and Profitability Dashboard developed using Mic
 
 ![Sales Dashboard](Excel_Sales_Dashboard.png)
 
+## Business Insights
+
+![Business Insights](Business_Insights.png)
+
+
 ## Key Performance Indicators
 - Total Revenue: $645.2K
 - Total Gross Profit: $296.4K
@@ -48,8 +53,9 @@ An interactive Sales Performance and Profitability Dashboard developed using Mic
 - Strengthen high-performing sales channels.
 
 ## Project Files
-- `Excel_Sales_Performance_Dashboard.xlsx` – Complete Excel workbook.
+- `Excel Sales Performance Dashboard.xlsx` – Complete Excel workbook.
 - `Excel_Sales_Dashboard.png` – Dashboard preview.
+- `Business_Insights.png` – Business insights and recommendations preview.
 
 ---
 **Project Type:** Excel Data Analysis & MIS Reporting
